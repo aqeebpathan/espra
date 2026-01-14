@@ -113,7 +113,7 @@ const categories = [
   },
   {
     name: "Cakes",
-    image: "/cake.jpeg",
+    image: "/menu-img3.jpeg",
     alt: "Homemade cakes and pastries freshly baked daily",
     href: "/",
   },
