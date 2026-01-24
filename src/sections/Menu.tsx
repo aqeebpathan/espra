@@ -14,7 +14,8 @@ const Menu = () => {
             Ready to serve
           </p>
           <p className="mt-2 text-center text-[clamp(2rem,6vw,6rem)] font-semibold text-[#191a1b] md:mt-4 md:pr-16 md:text-right lg:pr-52">
-            you <span className="text-[#085c35]">something good.</span>
+            you{" "}
+            <span className="font-bold text-[#085c35]">something good.</span>
           </p>
         </header>
 
